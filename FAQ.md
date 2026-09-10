@@ -2,7 +2,7 @@
 
 ## What is `EoSim`?
 
-ðŸ–¥ EoSim â€” Multi-Architecture Embedded Simulation Platform
+🖥 EoSim — Multi-Architecture Embedded Simulation Platform
 
 ## Which branch does this wiki describe?
 

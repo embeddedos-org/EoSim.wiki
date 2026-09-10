@@ -1,6 +1,6 @@
 # EoSim
 
-ðŸ–¥ EoSim â€” Multi-Architecture Embedded Simulation Platform
+🖥 EoSim — Multi-Architecture Embedded Simulation Platform
 
 This wiki is a maintained navigation layer for [embeddedos-org/EoSim](https://github.com/embeddedos-org/EoSim). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

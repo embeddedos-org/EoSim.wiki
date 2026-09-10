@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-ðŸ–¥ EoSim â€” Multi-Architecture Embedded Simulation Platform
+🖥 EoSim — Multi-Architecture Embedded Simulation Platform
 
 ## First steps
 
